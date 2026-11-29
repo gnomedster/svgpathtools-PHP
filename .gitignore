@@ -1,0 +1,17 @@
+# Composer / PHP tooling
+/vendor/
+/composer.phar
+/.phpunit.cache/
+*.log
+
+# Reference checkout (upstream Python project; not published with the PHP port).
+# Clone it separately or set SVGPATHTOOLS_PYTHON to use the differential tools.
+/python-svgpathtools/
+
+# Python bytecode from the optional differential oracle
+*.pyc
+__pycache__/
+
+# OS / editor files
+.DS_Store
+Thumbs.db

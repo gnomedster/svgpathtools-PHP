@@ -1,0 +1,6 @@
+# Keep shell/Python tools LF-terminated so they run under WSL/Linux.
+*.sh text eol=lf
+*.py text eol=lf
+
+# Normalise the rest of the text files to LF as well.
+* text=auto eol=lf
