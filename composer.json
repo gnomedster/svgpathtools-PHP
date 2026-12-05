@@ -1,9 +1,21 @@
 {
-    "name": "mathandy/svgpathtools-php",
+    "name": "gnomedster/svgpathtools-php",
     "description": "Native PHP port of svgpathtools: SVG path parsing, geometry and conversion.",
     "type": "library",
     "license": "MIT",
     "keywords": ["svg", "path", "bezier", "geometry", "php"],
+    "homepage": "https://github.com/gnomedster/svgpathtools-PHP",
+    "support": {
+        "issues": "https://github.com/gnomedster/svgpathtools-PHP/issues",
+        "source": "https://github.com/gnomedster/svgpathtools-PHP/tree/main"
+    },
+    "authors": [
+        {
+            "name": "gnomedster",
+            "email": "gnomedster@gmail.com",
+            "homepage": "https://www.oowia.com/"
+        }
+    ],
     "require": {
         "php": ">=8.1",
         "ext-dom": "*",
