@@ -15,13 +15,21 @@ Requires **PHP 8.1+** (verified on 8.5.13 and 8.6) with the `dom`, `xmlreader` a
 
 ## Installation
 
+The easiest way is Composer:
+
 ```bash
-git clone <this-repository> svgpathtools-php
+composer require gnomedster/svgpathtools-php
+```
+
+Then include `vendor/autoload.php` in your project.
+
+If you prefer to work from a checkout:
+
+```bash
+git clone https://github.com/gnomedster/svgpathtools-PHP.git svgpathtools-php
 cd svgpathtools-php
 composer install
 ```
-
-Or add it to an existing project with Composer and include `vendor/autoload.php`.
 
 ## Quick start
 
